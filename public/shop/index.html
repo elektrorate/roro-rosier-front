@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop | Casa Rosier</title>
+  <meta name="description" content="Piezas ceramicas creadas en el estudio. Objetos unicos, series pequenas y piezas disponibles para compra." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Nunito:wght@300;400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/base.css?v=1779882853" />
+  <link rel="stylesheet" href="../styles/classes.css?v=1779882853" />
+  <link rel="stylesheet" href="../styles/shop.css?v=1779882853" />
+  <link rel="stylesheet" href="../styles/footer.css?v=1779882853" />
+  <link rel="stylesheet" href="../styles/cookiebar.css?v=1779882853" />
+  <link rel="stylesheet" href="../styles/site.css?v=1779882853" />
+</head>
+<body class="shop-page" data-site-root="..">
+  <header class="header-interno page-hero" style="--page-hero-image: url('../img/hero-bg.jpg');" data-header-interno data-header-component="HeaderInterno" data-header-overlay="warm" data-header-alignment="center" data-header-height="medium">
+    <div class="navbar-global hero__top container" data-navbar-global>
+      <a class="hero__logo" href="../index.html#hero" aria-label="Casa Rosier">
+        <img class="hero__logo-image" src="../img/logo-header.png" alt="Casa Rosier" />
+      </a>
+      <button class="nav-mobile" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">Menu</button>
+      <nav class="hero__nav nav-desktop" aria-label="Principal" data-nav-root="desktop"></nav>
+      <nav id="mobile-menu" class="mobile-menu" aria-label="Principal movil" data-nav-root="mobile" hidden></nav>
+    </div>
+    <div class="header-interno__inner page-hero__inner container" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="shop-listing section">
+      <div class="container shop-listing__container">
+        <div class="shop-filters" data-shop-filters></div>
+        <div class="cards-grid shop-grid" data-shop-grid></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer">
+    <section id="contacto-footer" class="contact-footer">
+      <div class="container contact-footer__container">
+        <form class="contact-form" action="#" method="post">
+          <div class="contact-form__row">
+            <div><label for="nombre">Nombre</label><input id="nombre" class="contact-form__input" name="nombre" type="text" placeholder="Nombre" required></div>
+            <div><label for="email">Correo electronico *</label><input id="email" class="contact-form__input" name="email" type="email" placeholder="Correo electronico *" required></div>
+          </div>
+          <div><label for="telefono">Numero de telefono</label><input id="telefono" class="contact-form__input" name="telefono" type="tel" placeholder="Numero de telefono" required></div>
+          <div><label for="comentario">Comentario</label><textarea id="comentario" class="contact-form__textarea" name="comentario" placeholder="Comentario" required></textarea></div>
+          <button class="contact-form__submit" type="submit">Enviar</button>
+        </form>
+        <div class="contact-info">
+          <h2 class="contact-info__title">Contacto</h2>
+          <p class="contact-info__text">+34 600 000 000</p>
+          <p class="contact-info__line">Barcelona, Espana</p>
+          <p class="contact-info__line">Lunes a Sabado - 10:00 a 20:00</p>
+          <p class="contact-info__social-title">Siguenos en Nuestras Redes:</p>
+          <div class="contact-info__social">
+            <a class="contact-info__social-link" href="https://www.instagram.com/casarosier/" aria-label="Instagram" target="_blank" rel="noreferrer"><img src="../img/icon-instagram.svg" alt="" /></a>
+            <a class="contact-info__social-link" href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noreferrer"><img src="../img/icon-facebook.svg" alt="" /></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="site-legal"><p class="site-legal__copy">&copy; Casa Rosier</p></div>
+  </footer>
+
+  <div id="cookiebar" class="cookiebar" hidden>
+    <div class="cookiebar__inner">
+      <p class="cookiebar__text">Usamos cookies para mejorar tu experiencia. Consulta la <a href="../politica-privacidad.html">politica de privacidad</a>.</p>
+      <div class="cookiebar__actions">
+        <button class="cookiebar__btn" type="button" data-cookie-action="reject">rechazar</button>
+        <button class="cookiebar__btn cookiebar__btn--primary" type="button" data-cookie-action="accept">aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <a class="whatsapp-float" href="https://wa.me/34633788860" aria-label="Escribenos por WhatsApp" target="_blank" rel="noreferrer">
+    <img src="../img/icon-whatsapp.svg" alt="" />
+  </a>
+
+  <script src="../scripts/site.js?v=1779882853"></script>
+  <script src="../scripts/shop-data.js?v=1779882853"></script>
+  <script src="../scripts/shop-list.js?v=1779882853"></script>
+</body>
+</html>
+
